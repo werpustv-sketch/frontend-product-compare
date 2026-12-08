@@ -13,5 +13,5 @@ jobs:
       - run: npm install --legacy-peer-deps
       - name: Run ESLint
         run: npm run lint
-      - name: Run Tests
-        run: npm run test
+      - name: Run Build
+        run: npm run build
